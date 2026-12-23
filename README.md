@@ -2,7 +2,7 @@
     Odoo xml-rpc client wihout external dependencies.
 <br>
 
-	version: 0.0.7
+	version: 0.1.0
 	author: Joan A. Pinol
 	author_nickname: japinol
 	author_gitHub: japinol7
@@ -10,8 +10,8 @@
 <br>
 
 	Dependencies: None.
-	Python requires: 3.13 or greater.
-    Tested against Odoo 18.0 CE.
+	Python requires: 3.15 or greater.
+    Tested against Odoo 18.0 CE and 19.0 CE.
 <br>
 
 
@@ -42,7 +42,7 @@
 ### Install the last package tag released from this repo in your project
 Add this to your requirements.txt file: <br>
 
-    git+https://github.com/japinol7/odoo-xmlrpc.git@v0.0.7
+    git+https://github.com/japinol7/odoo-xmlrpc.git@v0.1.0
 
 <br>
 Alternatively, if you use an uv toml file: <br>
@@ -52,7 +52,7 @@ Alternatively, if you use an uv toml file: <br>
     ]
     
     [tool.uv.sources]
-    odoo-xmlrpc = { git = "https://github.com/japinol7/odoo-xmlrpc.git", rev = "v0.0.7" }
+    odoo-xmlrpc = { git = "https://github.com/japinol7/odoo-xmlrpc.git", rev = "v0.1.0" }
 
 <br>
 .

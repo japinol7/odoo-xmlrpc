@@ -1,11 +1,11 @@
 [project]
 name = "odoo-xmlrpc"
 authors = [{name = "Joan A. Pinol  (japinol)"}]
-version = "0.0.7"
+version = "0.1.0"
 classifiers = [
     "License :: MIT License",
 ]
-requires-python=">=3.13"
+requires-python=">=3.15"
 dependencies = [
 ]
 
